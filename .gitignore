@@ -1,0 +1,6 @@
+data/
+*.db
+*.json
+__pycache__/
+.env
+docker-compose.yml
